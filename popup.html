@@ -1,0 +1,24 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+body{width:260px;font-family:system-ui,Arial,sans-serif;padding:12px;margin:0;color:#111}
+h1{font-size:14px;margin:0 0 8px} p{font-size:12px;color:#555;line-height:1.4}
+label{display:block;font-size:11px;color:#555;margin:8px 0 3px}
+select,input{width:100%;box-sizing:border-box;padding:6px;border:1px solid #ccc;border-radius:6px}
+button{width:100%;margin-top:10px;padding:8px;border:0;border-radius:8px;background:#2563eb;color:#fff;cursor:pointer}
+button.secondary{background:#e5e7eb;color:#111}
+.small{font-size:11px;color:#777;margin-top:8px}
+</style></head>
+<body>
+<h1>Token Usage Overlay</h1>
+<p>Small movable overlay on every AI chat. It estimates tokens from visible chat text.</p>
+<label>AI</label>
+<select id="ai"></select>
+<label>Context limit (tokens)</label>
+<input id="limit" type="number" min="1000" step="1000">
+<label><input id="enabled" type="checkbox" checked> Show overlay on this site</label>
+<button id="save">Save</button>
+<button id="toggle" class="secondary">Show / Hide overlay</button>
+<button id="reset" class="secondary">Reset count</button>
+<p class="small">Honest limit: ChatGPT, Claude, Gemini etc. do not expose exact live token counts to extensions. This is an estimate (chars / words). For exact API usage, check the provider dashboard / API usage page. Muse reports % of weekly allowance, not exact tokens.</p>
+<script src="popup.js"></script>
+</body></html>

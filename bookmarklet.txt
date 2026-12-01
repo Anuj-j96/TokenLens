@@ -1,0 +1,7 @@
+HOW TO USE - NO EXTENSION NEEDED, WORKS IN MUSE:
+1. In Chrome, press Ctrl+Shift+B to show bookmarks bar.
+2. Right-click bookmarks bar > Add page.
+3. Name: Token Overlay
+4. URL: paste the javascript: code from bookmarklet.js (open that file, copy ALL of it, it starts with javascript:)
+5. Save. Now open muse.ai / ChatGPT / Claude, click the "Token Overlay" bookmark.
+6. A small pill appears top-right below the Call button, like the Call button itself. Click it to expand to % / tokens / bar. Drag it anywhere.

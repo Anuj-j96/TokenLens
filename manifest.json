@@ -1,0 +1,36 @@
+{
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Token Overlay"
+  },
+  "content_scripts": [
+    {
+      "css": [
+        "overlay.css"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "description": "TokenLens: a small floating pill that auto-tracks token usage % for Muse, ChatGPT, Claude, Gemini and every AI. No copy-paste, local only.",
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "icons": {
+    "128": "icon128.png",
+    "16": "icon16.png",
+    "48": "icon48.png"
+  },
+  "manifest_version": 3,
+  "name": "TokenLens - Live AI Token Tracker",
+  "permissions": [
+    "storage",
+    "activeTab"
+  ],
+  "version": "1.3.0"
+}
