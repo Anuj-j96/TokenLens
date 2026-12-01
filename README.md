@@ -1,6 +1,6 @@
 # TokenLens — Live AI Token Tracker
 
-A small floating pill, like the Muse Call button, that auto-tracks token usage % for every AI. No copy-paste, no upload, counted locally.
+A small floating pill,  that auto-tracks token usage % for every AI. No copy-paste, no upload, counted locally.
 
 Version 1.3.0 — MIT License.
 
